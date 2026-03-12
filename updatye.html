@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jude IT | Technology Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#020617;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+}
+
+.hero h1{
+font-size:60px;
+color:#38bdf8;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+max-width:700px;
+}
+
+.btn{
+margin-top:25px;
+padding:14px 35px;
+background:#38bdf8;
+border:none;
+border-radius:30px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* SERVICES */
+
+.services{
+padding:80px 8%;
+text-align:center;
+}
+
+.cards{
+margin-top:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#334155;
+}
+
+/* GALLERY */
+
+.gallery img:hover{
+    transform:scale(0.05);
+}
+
+.images{
+margin-top:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(photo-1498050108023-c5249f4df085,1fr));
+gap:20px;
+}
+
+.images img{
+width:5%;
+border-radius:3%;
+transition: 0.1em;s;
+}
+
+.images img:hover{
+transform:scale(0.1);
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 8%;
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>JUDE IT</h2>
+
+<div>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1 data-aos="fade-down">Jude IT Solutions</h1>
+
+<p data-aos="fade-up">
+We build modern websites, provide IT support, networking solutions,
+and digital technology services for businesses.
+</p>
+
+<button class="btn" data-aos="zoom-in">Get Started</button>
+
+</section>
+
+<section id="services" class="services">
+
+<h2 data-aos="fade-up">Our Services</h2>
+
+<div class="cards">
+
+<div class="card" data-aos="fade-up">
+<h3>Website Development</h3>
+<p>Modern responsive websites for businesses.</p>
+</div>
+
+<div class="card" data-aos="fade-up" data-aos-delay="200">
+<h3>Computer Repair</h3>
+<p>Professional hardware and software repair.</p>
+</div>
+
+<div class="card" data-aos="fade-up" data-aos-delay="400">
+<h3>Networking</h3>
+<p>Secure network installation and configuration.</p>
+</div>
+
+<div class="card" data-aos="fade-up" data-aos-delay="600">
+<h3>IT Support</h3>
+<p>Reliable IT services and maintenance.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+    <h2>My Work photos</h2>
+    <div class="gallery">
+      
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Coding">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+
+<h2 data-aos="fade-up">Contact Jude IT</h2>
+
+<p>Email: judesimiyu571@gmail.com</p>
+<p>Phone: +254 711373519</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Jude IT |work we me</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/254711373519">💬</a>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:1200,
+once:true
+});
+</script>
+
+</body>
+</html>
